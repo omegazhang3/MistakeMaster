@@ -575,7 +575,7 @@ export const translations = {
             seniorHigh: "Senior High",
             university: "University",
             login: {
-                title: "Login to Wrong Notebook",
+                title: "Login to MistakeMaster",
                 failed: "Login failed, please check your credentials",
                 error: "An error occurred, please try again",
                 loggingIn: "Logging in...",
@@ -689,7 +689,7 @@ export const translations = {
             }
         },
         app: {
-            title: "智能错题本",
+            title: "错题宝",
             subtitle: "AI 驱动的题目分析与智能复习",
             dragDrop: "拖拽图片到此处，或点击浏览",
             analyzing: "AI 正在分析...",
@@ -1008,7 +1008,7 @@ export const translations = {
                 title: "关于",
                 version: "当前版本",
                 github: "GitHub 仓库",
-                desc: "智能错题本 - AI 驱动的学习助手",
+                desc: "错题宝 - AI 驱动的学习助手",
                 releaseNotes: "发行说明",
                 feedback: "问题反馈",
                 copyright: "© 2025 Wttwins. All rights reserved.",

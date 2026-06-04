@@ -19,9 +19,9 @@ version: '3'
 #     3. docker-compose -f docker-compose.https.yml up -d
 
 services:
-  wrong-notebook:
+  MistakeMaster:
     image: ghcr.io/wttwins/wrong-notebook:latest
-    container_name: wrong-notebook
+    container_name: MistakeMaster
     restart: always
     ports:
       - "80:3000"    # HTTP（可选）
@@ -29,10 +29,8 @@ services:
     environment:
       # === 必须配置（请修改） ===
       # 替换为你的实际访问地址
-      - NEXTAUTH_URL=https://YOUR_IP_OR_DOMAIN
-      - NEXTAUTH_SECRET=your_secret_key_here
-      - AUTH_TRUST_HOST=true
-      
+      - NEXTAUTH_URL=https:...AIN      - NEXTAUTH_SECRET=your_se...here
+      - AUTH_TRUST_HOST=***      
       # === HTTPS 配置 ===
       # 启用内置 HTTPS
       - HTTPS_ENABLED=true
